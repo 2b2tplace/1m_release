@@ -1,0 +1,18 @@
+{
+    "type": "color_triangles",
+    "protocolVersion": 769,
+    "entries": [
+        {
+            "type": "foliage",
+            "topLeft": -15024384,
+            "bottomLeft": -5331926,
+            "bottomRight": -10444421
+        },
+        {
+            "type": "grass",
+            "topLeft": -12071629,
+            "bottomLeft": -4212907,
+            "bottomRight": -8342377
+        }
+    ]
+}

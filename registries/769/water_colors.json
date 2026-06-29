@@ -1,0 +1,46 @@
+{
+    "type": "water_colors",
+    "protocolVersion": 769,
+    "entries": [
+        {
+            "biomeType": "Default",
+            "color": -15250248
+        },
+        {
+            "biomeType": "ColdOcean",
+            "color": -12757034
+        },
+        {
+            "biomeType": "FrozenOcean",
+            "color": -13027127
+        },
+        {
+            "biomeType": "LukewarmOcean",
+            "color": -12210702
+        },
+        {
+            "biomeType": "Swamp",
+            "color": -10388636
+        },
+        {
+            "biomeType": "WarmOcean",
+            "color": -12331538
+        },
+        {
+            "biomeType": "Meadow",
+            "color": -15839537
+        },
+        {
+            "biomeType": "MangroveSwamp",
+            "color": -12944790
+        },
+        {
+            "biomeType": "CherryGrove",
+            "color": -10635281
+        },
+        {
+            "biomeType": "PaleGarden",
+            "color": -9008995
+        }
+    ]
+}

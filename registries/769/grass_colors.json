@@ -1,0 +1,30 @@
+{
+    "type": "grass_colors",
+    "protocolVersion": 769,
+    "entries": [
+        {
+            "biomeType": "Badlands",
+            "color": -7306931
+        },
+        {
+            "biomeType": "CherryGrove",
+            "color": -4793503
+        },
+        {
+            "biomeType": "Swamp",
+            "color": -9801671
+        },
+        {
+            "biomeType": "MangroveSwamp",
+            "color": -7491289
+        },
+        {
+            "biomeType": "DarkForest",
+            "color": -11503054
+        },
+        {
+            "biomeType": "PaleGarden",
+            "color": -8944781
+        }
+    ]
+}
