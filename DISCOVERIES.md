@@ -56,3 +56,5 @@ Many interesting things were found in this download, and many were unfortunately
   doors, half beds, illegally floating blocks, illegally placed blocks such as saplings and others that can't be placed on
   piston heads, please let us know. Update suppression was one of our best guesses, but there is no publicly known method
   that could work on 2b2t.
+
+> #### This file was taken from our [**GitHub**](https://github.com/2b2tplace/1m_release)

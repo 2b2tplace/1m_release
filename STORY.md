@@ -1,5 +1,5 @@
 # The Full Story
-For a project that lasted for almost 2 years already, there has to be a story behind it. You can read all of it here.
+For a project that lasted for 2 years already, there has to be a story behind it. You can read all of it here.
 
 ## The First Test (512k² Overworld)
 Our first goal was breaking
@@ -107,4 +107,6 @@ the remaining prio to redownload 100k² to bring spawn up to date, as well as ga
 extending to 1,074,000², but this extension was not fully finished.
 
 Following the 1m², we searched the data for everything we could possibly think of. You can see all discoveries made
-from the data gathered during this project [here](DISCOVERIES.md).
+from the data gathered during this project [here](https://github.com/2b2tplace/1m_release/blob/main/DISCOVERIES.md).
+
+> #### This file was taken from our [**GitHub**](https://github.com/2b2tplace/1m_release)
