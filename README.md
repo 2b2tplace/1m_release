@@ -66,12 +66,8 @@ See all discoveries made using the data gathered from this project in
 have the option to download a smaller area. See [self hosting setup](#setting-it-up-locally) for more information.
 
 ## Torrent
-- **Torrent**: PLACEHOLDER
-- **Magnet**: PLACEHOLDER
-
-#### For advanced users:
-- **Magnet (v1 only)**: PLACEHOLDER
-- **Magnet (v2 only)**: PLACEHOLDER
+- **Torrent**: <https://2b2t.place/7ebd1291770e88ce41fa250463fac8e8610ebcb2.torrent>
+- **Magnet**: `magnet:?xt=urn:btih:7ebd1291770e88ce41fa250463fac8e8610ebcb2&dn=1million_2b2t&xl=15072382418944&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.dg2.i2p%2Fa&tr=udp%3A%2F%2Fopentracker.simp.i2p%2Fa&tr=http%3A%2F%2Fopentracker.skank.i2p%2Fa&tr=udp%3A%2F%2Ftracker.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce`
 
 The public data dump contains not only the 2026 1M² Overworld, but also the 2024 512k² Overworld, 256k² End, as well as
 100k² Nether. Additionally, the Nether spawn area has been downloaded around 700 times (hourly) from December 30 2025 to 
