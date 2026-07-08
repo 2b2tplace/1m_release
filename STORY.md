@@ -13,9 +13,10 @@ around the server.
 The 512k² Overworld download was done using headless bot instances hosted on BMProxy, running a custom autopilot elytra
 fly bot made possible using Fake Fly and Boost elytra fly. 24 accounts were used to download the outer sections past
 256k², 3 accounts redownloading 256k², and 1 account redownloading 15k² over and over again, which was then used to
-create the delta heatmap timelapse used at the beginning of the Enclave's Dofnear YouTube video. It shows all block
+create the delta heatmap timelapse used at the beginning of the 
+[Enclave's Dofnear YouTube video](https://www.youtube.com/watch?v=0tsblY9MjrQ). It shows all block
 changes made within that area during a 1 month period, and served as a compression benchmark for our custom file format
-(zvcr) that uses delta snapshots to store multiple snapshots of the world. That benchmark was absolutely worth it, as it
+([zvcr](https://github.com/2b2tplace/zvcr)) that uses delta snapshots to store multiple snapshots of the world. That benchmark was absolutely worth it, as it
 showed how effective this form of compression is, even for something as organic as 2b2t spawn. The filesize increase
 from these snapshots is absolutely negligent, mission success.
 
@@ -95,7 +96,7 @@ a group called the Devs, of their group logo. Initially we trolled some of their
 after. We kept their project a secret and I reached out to the leader of that obsidian logo project, offering to provide
 them a render of their logo. This was eventually used in their announcement,
 [Reddit Post](https://www.reddit.com/r/2b2t/comments/1szh4tl)
-and upcoming YouTube video.
+and later, the [YouTube video](https://www.youtube.com/watch?v=Y1BO6p7KJbI).
 
 While the 1m² was nearing completion, we contacted SalC1 early to discuss the possibility of a video, and he agreed, 
 despite originally being done with 2b2t. A lot of time and effort went into making this video possible, and he poured
