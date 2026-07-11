@@ -374,12 +374,12 @@ Jelle, obvTiger, Philipp, DaPorkchop, \_m\_o\_t\_h\_r\_a\_, Fuchs, VADemon, and 
 Thanks to all of these people, the data is available via torrent and extremely flexible to download & self-host. Without
 them, the public release would have been nowhere near as user-friendly.
 
-A huge thank you to SalC1 for making the YouTube video surrounding this world download project and spending countless
-hours revising the script, editing, and going back and forth with us to make the video as high quality and perfect as
-possible. This was despite him being originally done with 2b2t altogether, due to the censorship done by the server
-owner(s), and, of course, due to Microslop. But given that he has a huge interest in archiving internet history, he was
-still willing to make a video about our project, and I am very, very grateful for that. You can see he poured his heart
-and soul into the video.
+A huge thank you to SalC1 for making the [YouTube video](https://youtu.be/HDyze1YlOrI) surrounding this world download
+project and spending countless hours revising the script, editing, and going back and forth with us to make the video as
+high quality and perfect as possible. This was despite him being originally done with 2b2t altogether, due to the
+censorship done by the server owner(s), and, of course, due to Microslop. But given that he has a huge interest in
+archiving internet history, he was still willing to make a video about our project, and I am very, very grateful for
+that. You can see he poured his heart and soul into the video.
 
 I want to thank all members of the Enclave that helped with the initial 512k² project in 2024. Many members contributed
 their alternate Minecraft accounts for use in the project, adding up to 28 accounts in total. Thank you to Fuch, 
