@@ -29,6 +29,9 @@ archival to the public. You may choose any of our Tiers, but you will receive th
 donation amount.
 Alternatively, you can directly donate a specific sum via our [**Stripe**](https://donate.2b2t.place).
 
+2b2t.place is an independent and unofficial community-maintained project and is not affiliated with, or endorsed by 
+2b2t, Mojang or Microsoft.
+
 <img src="https://raw.githubusercontent.com/2b2tplace/.github/refs/heads/main/profile/logo.png" width="100" alt=""/>
 
 # Overview
@@ -40,10 +43,57 @@ Alternatively, you can directly donate a specific sum via our [**Stripe**](https
 > - [**Notice**](#notice)
 
 # TLDR of what went down
+## Context
+"2b2t" (2builders2tools, or 2b2t.org) is a multiplayer vanilla survival Minecraft server (Java Edition) founded in
+December 2010 that is always online and historically had no rules, no map resets, and little modifications to vanilla Minecraft.
+With no rules (anarchy), the server constantly sees players using hacks and exploits to gain an advantage over others.
+With no map resets, players all around the world have connected to this server and accumulated over a decade of digital
+history in a single Minecraft world, with the map now measuring 80 TB according to the official 2b2t website. Many other
+Minecraft servers reset their map occasionally to restart from a blank state and 'clean up' the mess created by the
+players and all builds, changes to terrain, progress is erased in doing so.
+On 2b2t, the map has not, and will never, reset. Combine this with the aspect of having no rules and you get a
+post-apocalyptic hell that looks like 2b2t. Given how interesting this premise is, the server constantly sees hundreds
+of players online, and many more hundreds of players sitting in a queue, with the option to pay $20 monthly to skip that
+queue instantly (priority queue), which is how the server funds itself.
+
+This server has been the oldest Minecraft server with a *promise* of complete freedom and to keep running on the same
+map forever.
+
+### Downfall
+That promise has already been broken. In 2023, the server updated to the latest Minecraft version, which was highly
+anticipated by all players as the server has been stuck on Minecraft version 1.12.2 for a very long time, jumping to 1.19
+in a single update. As soon as it updated, it also brought along some changes: A "soft item economy reset" which deleted
+and limited a long list of items in all inventories, "bad items" that were snuck in using backdoors in the past have been
+completely wiped from existence, old chunks from older game versions with little player interaction deleted.
+And finally, official rules have been added, with one of the rules disallowing the "use of exploits, bugs or flawed game
+mechanics to cause server disruption or lag" (see more [here](https://www.youtube.com/watch?v=gIykm_s_CJs)).
+
+Naturally, the playerbase protested against these changes, storming the server owners with requests to refund their
+priority queue. After two weeks of running on 1.19, the owners finally complied, and rolled back the map to the state it
+was in prior to the update after a vote, now without some of the most controversial changes.
+The new rules remained (renamed to "terms").
+
+As more time passed, older players quit, newer players joined and the server continued as usual. Then, the 2b2t owners
+decided to implement support for Minecraft Bedrock Edition players to join as well. This may seem like a good change at
+first glance, allowing a wider audience to experience the server, but it had catastrophic consequences for the server.
+Unlike the Java Edition of the game, Bedrock Edition is heavily moderated by Microslop, so of course they could not turn
+a blind eye on 2b2t. The server now became stricter, censoring not only hateful symbols and hate speech, but also
+entirely harmless slurs written on signs. Again, players protested against these changes, this time by placing large
+amounts of hateful symbols and hate speech on signs all around the server, going as far as building large NSFW pixel art
+in the sky, with the goal of the 2b2t admins unable to keep up and eventually have the server blacklisted by Microslop.
+This event ended in all symbols being removed by the server owners afterwards, with manual methods combined with
+automatic detections.
+
+### Archival Project
+We don't like the direction the server is moving in, so we decided to archive it. The owners of 2b2t can no longer be
+trusted to operate the server the same way it has historically been. It is no longer anarchy, and it is no longer
+no-reset. Considering we had already broken the largest world download record a year before, we felt confident enough to
+break it again. Here is the full recap:
+
 - In June of 2024, Fuch and I started a project to download a large area of the server. I created a custom file 
   format to save on storage, along with a custom world download server, and a basic autopilot.
 - At the end of 2024, we launched 28 bot accounts on BMProxy to download a 512k² Overworld area, with the intent to find
-  bases, and covering up the entire thing as a fake larp coord exploit with the Enclave. This was achieved within 17 days.
+  bases. This was achieved within 17 days.
 - In June of 2025, 2b2t finally updated to 1.21.4, and the nether roof was accidentally left enabled. We decided to use
   this while it was possible, and promptly launched 6 accounts to download a 100k² Nether area, finishing in under a week.
 - Right after Christmas Eve of 2025, we launched a new project to download a 1M² Overworld area of the server. We also 
