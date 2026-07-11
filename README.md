@@ -1,9 +1,22 @@
 # The 1,024,000² 2b2t World Download Project (1M²). And More.
-It's finally here. Totalling 13.7 TiB of highly compressed 2b2t world data, which includes the following:
+It's finally here. The largest available Minecraft world, totalling 15 TB (13.7 TiB) of highly compressed world data of the
+Minecraft server 2b2t, which includes the following:
 - a 1,024,000² (1M²) area of the Overworld (Dec 25 2025 - Apr 13 2026),
 - a 512,000² (512k²) area of the Overworld (Nov 11 2024 - Dec 12 2024),
 - a 256,000² (256k²) area of the End (Jan 23 2026 - Feb 15 2026),
 - a 100,000² (100k²) area of the Nether (Jun 9 2025 - Jun 14 2025)
+
+TLDR: A group of autists preserve their favorite Minecraft server to a sidelength of 1 million blocks in a large public
+archive for anyone to download, using 28 bot accounts that fly around the map, storing all world data sent by the server
+locally.
+
+**Torrent and Info**: <https://2b2t.place/1million> \
+**YouTube Video**: <https://youtu.be/HDyze1YlOrI> \
+**GitHub**: <https://github.com/2b2tplace> \
+**Discord**: <https://discord.2b2t.place> \
+**Patreon**: <https://patreon.com/2b2tplace> \
+**Stripe**: <https://donate.2b2t.place> \
+**Reddit Post**: <https://www.reddit.com/r/2b2t_Uncensored/comments/1utjkik>
 
 This wasn't easy to accomplish in the slightest, and took over a year of constant development and stress testing. With
 severe weaponized autism, the help of several people involved, thousands of dollars spent, and countless hours wasted,
@@ -59,7 +72,7 @@ queue instantly (priority queue), which is how the server funds itself.
 This server has been the oldest Minecraft server with a *promise* of complete freedom and to keep running on the same
 map forever.
 
-### Downfall
+## Downfall
 That promise has already been broken. In 2023, the server updated to the latest Minecraft version, which was highly
 anticipated by all players as the server has been stuck on Minecraft version 1.12.2 for a very long time, jumping to 1.19
 in a single update. As soon as it updated, it also brought along some changes: A "soft item economy reset" which deleted
@@ -69,24 +82,24 @@ And finally, official rules have been added, with one of the rules disallowing t
 mechanics to cause server disruption or lag" (see more [here](https://www.youtube.com/watch?v=gIykm_s_CJs)).
 
 Naturally, the playerbase protested against these changes, storming the server owners with requests to refund their
-priority queue. After two weeks of running on 1.19, the owners finally complied, and rolled back the map to the state it
-was in prior to the update after a vote, now without some of the most controversial changes.
-The new rules remained (renamed to "terms").
+$20 priority queue, and chargebacks in some cases. After two weeks of running on 1.19, the owners finally complied, and
+rolled back the map to the state it was in prior to the update after a vote, now without some of the most controversial
+changes. The new rules remained (renamed to "terms").
 
 As more time passed, older players quit, newer players joined and the server continued as usual. Then, the 2b2t owners
 decided to implement support for Minecraft Bedrock Edition players to join as well. This may seem like a good change at
 first glance, allowing a wider audience to experience the server, but it had catastrophic consequences for the server.
 Unlike the Java Edition of the game, Bedrock Edition is heavily moderated by Microslop, so of course they could not turn
-a blind eye on 2b2t. The server now became stricter, censoring not only hateful symbols and hate speech, but also
-entirely harmless slurs written on signs. Again, players protested against these changes, this time by placing large
-amounts of hateful symbols and hate speech on signs all around the server, going as far as building large NSFW pixel art
-in the sky, with the goal of the 2b2t admins unable to keep up and eventually have the server blacklisted by Microslop.
-This event ended in all symbols being removed by the server owners afterwards, with manual methods combined with
-automatic detections.
+a blind eye on 2b2t. The server now became stricter, censoring hateful symbols, hate speech and obscene language on signs
+and in chat, including swear words such as "hoe" (an actual item in the game, e.g. "Diamond Hoe" would be censored). 
+Again, players protested against these changes, this time by placing large amounts of hateful symbols and hate speech on
+signs all around the server, going as far as building large NSFW pixel art in the sky, with the goal of the 2b2t admins
+unable to keep up and eventually have the server blacklisted by Microslop. This event ended in all symbols being removed
+by the server owners afterwards, with manual methods combined with automatic detections.
 
-### Archival Project
-We don't like the direction the server is moving in, so we decided to archive it. The owners of 2b2t can no longer be
-trusted to operate the server the same way it has historically been. It is no longer anarchy, and it is no longer
+## Archival Project
+The community doesn't like the direction the server is moving in, so we decided to archive it. The owners of 2b2t can no
+longer be trusted to operate the server the same way it has historically been. It is no longer anarchy, and it is no longer
 no-reset. Considering we had already broken the largest world download record a year before, we felt confident enough to
 break it again. Here is the full recap:
 
