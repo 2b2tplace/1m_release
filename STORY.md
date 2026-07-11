@@ -59,36 +59,36 @@ nether roof was still enabled by this time, we got greedy and started extending 
 nether roof was finally disabled midway through the 300k² extension. Thankfully, the 100k² was a project success,
 although missing many chunks from the faulty improvised software we had to use, as well as still missing 15k² at spawn.
 
-In total, 74646 region files were downloaded, amounting to 90.76 GB. This project lasted from June 9 2025 to
-June 14 2025.
+In total, 74646 region files were downloaded, amounting to 90.76 GB. This project lasted from June 9, 2025 to
+June 14, 2025.
 
 Of course, the data was scanned for water. Nothing was found. Incredibly sad. No illegal blocks were found either,
 aside from the already publicly known illegal bedrock.
 
-## Breaking our own Record and Brushing Up (1.024m² Overworld + 256k² End)
+## Breaking our own Record and Brushing Up (1M² Overworld + 256k² End)
 Seeing the flaws in my code, I started quickly cleaning up and refactoring everything. Around the same time, I got the
-idea to make a public archival project anyone could contribute to (which is now 2b2t.place), and developed PlaceProxy.
-mahan also properly updated BMProxy to 1.21.4, and the bug that caused bots to miss chunks was fixed. The months passed,
-and fast forward to December of 2025, we were just about ready to start a new download project. The stars aligned, and
-Fuch had enough funds to sustain a 1,024,000² Overworld download project (1m²), which was going to take over 3 months
+idea to make a public archival project anyone could contribute to (which is now <2b2t.place>), and developed PlaceProxy.
+mahan also properly updated BMProxy to 1.21.4, and the bug that caused bots to miss chunks was fixed. The months passed, 
+fast forward to December of 2025, we were just about ready to start a new download project. The stars aligned, and
+Fuch had enough funds to sustain a 1,024,000² Overworld download project (1M²), which was going to take over 3 months
 and thousands of dollars in priority queue and server costs to complete. Now being separate from the Enclave also meant
 we had to purchase our own large supply of Minecraft accounts, which was an additional cost to consider.
 
 Right after Christmas of 2025, we launched 5 bots, just to test new chunk downloading speeds. Surprisingly, 2b2t had
 noticeable performance improvements making this project even viable in the first place. More accounts were added every
-few days, until we reached 20 accounts, downloading the outer sections of 1m², specifically past 512k². A few weeks
+few days, until we reached 20 accounts, downloading the outer sections of 1M², specifically past 512k². A few weeks
 after that, we also decided to redownload the 256k² of the End dimension with 5 additional bot accounts, since we lost
-the data last time. Later, 2 additional accounts were added to help redownload 256k² and 512k² during the 1m² project.
+the data last time. Later, 2 additional accounts were added to help redownload 256k² and 512k² during the 1M² project.
 
 The 256k² End world download was also quickly completed in only 24 days, with 252175 region files in total, amounting to
 merely 24 GB, thanks to the low entropy of the end (consisting out of only a few different blocks) and efficient palette
-compression. The End world download lasted from January 23 2026 to February 15 2026.
+compression. The End world download lasted from January 23, 2026 to February 15, 2026.
 
 Around the same time, I started manually redownloading our missing 15k² of Nether spawn with the help of candyking24 and
 catgirlmatty. Most of it has been redownloaded, with only minor gaps remaining in the Nether data, mostly completing the
 100k² Nether world download.
 
-With everything else complete, all that remained was to wait for the 1m² Overworld download to finish. In the meantime,
+With everything else complete, all that remained was to wait for the 1M² Overworld download to finish. In the meantime,
 we noticed something huge being built in the sky, relatively far away from spawn. It appeared as random stripes all
 across the world download. Upon further investigation, we realized it was a new large obsidian megastructure, made by
 a group called the Devs, of their group logo. Initially we trolled some of their bot accounts, but stopped not long
@@ -97,14 +97,14 @@ them a render of their logo. This was eventually used in their announcement,
 [Reddit Post](https://www.reddit.com/r/2b2t/comments/1szh4tl)
 and upcoming YouTube video.
 
-While the 1m² was nearing completion, we contacted SalC1 early to discuss the possibility of a video, and he agreed, 
-despite originally being done with 2b2t. A lot of time and effort went into making this video possible, and he poured
-his heart and soul into making it. Watch the SalC1 video about the topic [here](https://youtu.be/HDyze1YlOrI).
+While the 1M² was nearing completion, we contacted SalC1 early to discuss the possibility of a video, and he agreed, 
+despite originally being done with 2b2t. A lot of time and effort went into making this video possible. He poured
+his heart and soul into making it. Watch the SalC1 video documentary [here](https://youtu.be/HDyze1YlOrI).
 
-In total, an astonishing 16.081 TB of Overworld data was downloaded. The 1m² download project, alongside Nether gap
-filling, and the End 256k² were all completed between December 25 2025 and April 13 2026, taking only 109 days. We used
+In total, an astonishing 16.081 TB of Overworld data was downloaded. The 1M² download project, alongside Nether gap
+filling, and the End 256k² were all completed between December 25 2025 and April 13, 2026, taking only 109 days. We used
 the remaining prio to redownload 100k² to bring spawn up to date, as well as gap filling larger missing spots and then
 extending to 1,074,000², but this extension was not fully finished.
 
-Following the 1m², we searched the data for everything we could possibly think of. You can see all discoveries made
+Following the 1M², we searched the data for everything we could possibly think of. You can see all discoveries made
 from the data gathered during this project [here](DISCOVERIES.md).
