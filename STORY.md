@@ -26,8 +26,8 @@ server to the point of it not being worth extending. We switched focus to redown
 of the End dimension, and as it was about to finish, the owner(s) of 2b2t patched Boost elytra fly. The data of the End
 dimension was later unfortunately corrupted and lost.
 
-In total, 1174029 region files were downloaded, amounting to 4.23 TB. This project lasted from November 11 2024 to
-December 12 2024.
+In total, 1174029 region files were downloaded, amounting to 4.23 TB. This project lasted from November 11, 2024 to
+December 12, 2024.
 
 That was the end of that. 17 days for 512k² alone, and the previous record of 256k² already broken. But we weren't done.
 
@@ -60,8 +60,8 @@ nether roof was still enabled by this time, we got greedy and started extending 
 nether roof was finally disabled midway through the 300k² extension. Thankfully, the 100k² was a project success,
 although missing many chunks from the faulty improvised software we had to use, as well as still missing 15k² at spawn.
 
-In total, 74646 region files were downloaded, amounting to 90.76 GB. This project lasted from June 9 2025 to
-June 14 2025.
+In total, 74646 region files were downloaded, amounting to 90.76 GB. This project lasted from June 9, 2025 to
+June 14, 2025.
 
 Of course, the data was scanned for water. Nothing was found. Incredibly sad. No illegal blocks were found either,
 aside from the already publicly known illegal bedrock.
@@ -83,7 +83,7 @@ the data last time. Later, 2 additional accounts were added to help redownload 2
 
 The 256k² End world download was also quickly completed in only 24 days, with 252175 region files in total, amounting to
 merely 24 GB, thanks to the low entropy of the end (consisting out of only a few different blocks) and efficient palette
-compression. The End world download lasted from January 23 2026 to February 15 2026.
+compression. The End world download lasted from January 23, 2026 to February 15, 2026.
 
 Around the same time, I started manually redownloading our missing 15k² of Nether spawn with the help of candyking24 and
 catgirlmatty. Most of it has been redownloaded, with only minor gaps remaining in the Nether data, mostly completing the
@@ -99,11 +99,11 @@ them a render of their logo. This was eventually used in their announcement,
 and later, the [YouTube video](https://www.youtube.com/watch?v=Y1BO6p7KJbI).
 
 While the 1M² was nearing completion, we contacted SalC1 early to discuss the possibility of a video, and he agreed, 
-despite originally being done with 2b2t. A lot of time and effort went into making this video possible, and he poured
-his heart and soul into making it. Watch the SalC1 video about the topic [here](https://youtu.be/HDyze1YlOrI).
+despite originally being done with 2b2t. A lot of time and effort went into making this video possible. He poured
+his heart and soul into making it. Watch the SalC1 video documentary [here](https://youtu.be/HDyze1YlOrI).
 
 In total, an astonishing 16.081 TB of Overworld data was downloaded. The 1M² download project, alongside Nether gap
-filling, and the End 256k² were all completed between December 25 2025 and April 13 2026, taking only 109 days. We used
+filling, and the End 256k² were all completed between December 25, 2025 and April 13, 2026, taking only 109 days. We used
 the remaining prio to redownload 100k² to bring spawn up to date, as well as gap filling larger missing spots and then
 extending to 1,074,000², but this extension was not fully finished.
 
