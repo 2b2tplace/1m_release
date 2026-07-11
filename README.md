@@ -16,7 +16,8 @@ locally.
 **Discord**: <https://discord.2b2t.place> \
 **Patreon**: <https://patreon.com/2b2tplace> \
 **Stripe**: <https://donate.2b2t.place> \
-**Reddit Post**: <https://www.reddit.com/r/2b2t_Uncensored/comments/1utjkik>
+**Reddit Post (r/2b2t_Uncensored)**: <https://www.reddit.com/r/2b2t_Uncensored/comments/1utjkik> \
+**Reddit Post (r/DataHoarder)**: <https://www.reddit.com/r/DataHoarder/comments/1utkt5s>
 
 This wasn't easy to accomplish in the slightest, and took over a year of constant development and stress testing. With
 severe weaponized autism, the help of several people involved, thousands of dollars spent, and countless hours wasted,
