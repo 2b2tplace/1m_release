@@ -17,7 +17,7 @@ locally.
 **Patreon**: <https://patreon.com/2b2tplace> \
 **Stripe**: <https://donate.2b2t.place> \
 **Reddit Post (r/2b2t_Uncensored)**: <https://www.reddit.com/r/2b2t_Uncensored/comments/1utjkik> \
-**Reddit Post (r/DataHoarder)**: <https://www.reddit.com/r/DataHoarder/comments/1utkt5s>
+**Reddit Post (r/DataHoarder)**: <https://www.reddit.com/r/DataHoarder/comments/1uto9h2>
 
 This wasn't easy to accomplish in the slightest, and took over a year of constant development and stress testing. With
 severe weaponized autism, the help of several people involved, thousands of dollars spent, and countless hours wasted,
@@ -229,7 +229,7 @@ away from the center of the world, or `2 * 32 * 512 = 32768` blocks away from 0,
 contains a world with a sidelength of 65536 blocks.
 
 ## Mounting as a Read-Only Filesystem
-You can use the [`mount.sh`](mount.sh) script to mount all ring SquashFS images. The script also overlays all rings into
+You can use the [`mount.sh`](https://github.com/2b2tplace/1m_release/blob/main/mount.sh) script to mount all ring SquashFS images. The script also overlays all rings into
 one combined filesystem, which you can then use as a zvcr directory for the official zvcr-related tools that expect them.
 
 Additionally, there are two ways to mount: either with FUSE, or using the available kernel modules. FUSE will always be
@@ -251,7 +251,7 @@ Options:
   -h                        Show this help message
 ```
 
-To unmount, use the [`unmount.sh`](unmount.sh) script.
+To unmount, use the [`unmount.sh`](https://github.com/2b2tplace/1m_release/blob/main/unmount.sh) script.
 ```
 Usage: ./unmount.sh [-r </path/to/ring-mount>] [-t </path/to/wdl-mount>]
 Options:
@@ -267,7 +267,7 @@ Options:
   the method described above instead.
 
 For different use cases, or for even better performance, you may not want to mount the data as a read-only filesystem. 
-You can use the [`extract.sh`](extract.sh) script to simply extract everything into a directory instead. The script also
+You can use the [`extract.sh`](https://github.com/2b2tplace/1m_release/blob/main/extract.sh) script to simply extract everything into a directory instead. The script also
 seamlessly merges all rings into one combined directory, which you can then use as a zvcr directory for the official 
 zvcr-related tools that expect them, similarly to the OverlayFS method above.
 
@@ -511,7 +511,7 @@ The Minecraft world data contains user-generated content created by third partie
 content is claimed by the publisher, and no license is granted for reuse of that content.
 
 All scripts, documentation, and derived works created by the project maintainers strictly within this repository and the
-released torrent are licensed under [CC0 1.0 Universal](LICENSE).
+released torrent are licensed under CC0 1.0 Universal.
 
 The *"2b2t Wayback Minecraft server"* refers to an unofficial community archive (available to the public in the
 form of a Minecraft server) specifically preserving the Minecraft server 2b2t.org and is not affiliated with, nor does
