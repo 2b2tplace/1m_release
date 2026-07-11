@@ -162,7 +162,7 @@ You can use the following tools to do various things with the data:
   goes past the expected range.
 
 # See it for yourself
-If you can't download this entire data dump for yourself, you can visit our *2b2t Wayback Machine Minecraft server*. You
+If you can't download this entire data dump for yourself, you can visit our *2b2t Wayback Minecraft server*. You
 can use the `/flashback` command to browse through historical snapshots of the map and fly around in spectator mode or 
 `/tp` to visit any coordinates. Our public service is available for free, and more historical snapshots will be added
 very soon. In the future, we plan to expand the historical data view as far back as 2011.
@@ -470,7 +470,7 @@ KayQuack, WhiteAtlas and mahan.
 It doesn't feel right to credit myself (crayne), but in case you're curious, I wrote the code for:
 - the custom file format used to store the downloads (zvcr),
 - PlaceProxy and the PlaceTools mod, which will soon allow anyone to contribute to our public archive,
-- the *2b2t Wayback Machine*, powered by PlaceViewer and zvcr, letting you flashback in time on the 2b2t map,
+- the *2b2t Wayback Server*, powered by PlaceViewer and zvcr, letting you flashback in time on the 2b2t map,
 - the elytra autopilot(s) (an older version using the Boost elytra flight exploit, a newer version using Pitch40),
 - the data-mining program, to find all sorts of interesting things,
 - core utilities to do operations with zvcr and mca region files (merge, render, upgrade, export, import, ...).
@@ -499,7 +499,7 @@ content is claimed by the publisher, and no license is granted for reuse of that
 All scripts, documentation, and derived works created by the project maintainers strictly within this repository and the
 released torrent are licensed under [CC0 1.0 Universal](LICENSE).
 
-The *"2b2t Wayback Machine Minecraft server"* refers to an unofficial community archive (available to the public in the
+The *"2b2t Wayback Minecraft server"* refers to an unofficial community archive (available to the public in the
 form of a Minecraft server) specifically preserving the Minecraft server 2b2t.org and is not affiliated with, nor does
 it constitute endorsement by, the [Internet Archive, the Wayback Machine](https://archive.org/), Mojang Studios, 
 Microsoft, or the operators of 2b2t.org.
