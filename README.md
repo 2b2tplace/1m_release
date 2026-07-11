@@ -1,6 +1,6 @@
-# The 1,024,000² 2b2t World Download Project (1m²). And More.
+# The 1,024,000² 2b2t World Download Project (1M²). And More.
 It's finally here. Around 24 TB total of 2b2t world data, which includes the following:
-- a 1,024,000² (1m²) area of the Overworld (Dec 25 2025 - Apr 13 2026),
+- a 1,024,000² (1M²) area of the Overworld (Dec 25 2025 - Apr 13 2026),
 - a 512,000² (512k²) area of the Overworld (Nov 11 2024 - Dec 12 2024),
 - a 256,000² (256k²) area of the End (Jan 23 2026 - Feb 15 2026),
 - a 100,000² (100k²) area of the Nether (Jun 9 2025 - Jun 14 2025)
@@ -19,7 +19,7 @@ our [YouTube channel](https://youtu.be/zpOhk027LpI).
   bases, and covering up the entire thing as a fake larp coord exploit with the Enclave. This was achieved within 17 days.
 - In June of 2025, 2b2t finally updated to 1.21.4, and the nether roof was accidentally left enabled. We decided to use
   this while it was possible, and promptly launched 6 accounts to download a 100k² Nether area, finishing in under a week.
-- Right after Christmas Eve of 2025, we launched a new project to download a 1m² Overworld area of the server. We also 
+- Right after Christmas Eve of 2025, we launched a new project to download a 1M² Overworld area of the server. We also 
   went and manually gapfilled some missing parts of the Nether. Lastly, we downloaded a 256k² area of the End at the same
   time. This final project took 109 days to complete, finishing in April 2026.
 
@@ -67,7 +67,7 @@ In the meantime, there is an additional effort to upgrade the entire 2024 512k²
 
 There is a lot of behind the scenes work going on, and we ask you to remain patient while we resolve these issues.
 
-The final Torrent will likely be released as a Squashfs container, including the 2026 1m² Overworld, 2024 512k² Overworld, 2026 256k² End, and 2025 100k² Nether, as organized zvcr files in a single archive.
+The final Torrent will likely be released as a Squashfs container, including the 2026 1M² Overworld, 2024 512k² Overworld, 2026 256k² End, and 2025 100k² Nether, as organized zvcr files in a single archive.
 
 # Why is the software release taking so long?
 A huge chunk of the software does not support tile entities yet. This includes the region file merging, exporting, importing and other miscellaneous code that would be necessary for a usable archive. I've been working on this project in parallel with studying for exams at university, which further delays the efforts to get this out quick.
@@ -128,7 +128,7 @@ as cool as this.
   throughout and correcting me on some wrong info that I gave to SalC1
 - EastAlpha and Philipp, and the other members of the Devs, for coordinating with us on properly timing the releases of 
   the world download, and the their group logo project, also making the final render of the map way more interesting
-- candyking24 and Russianxd, for helping check and filter many locations from the 1m², providing many interesting ideas 
+- candyking24 and Russianxd, for helping check and filter many locations from the 1M², providing many interesting ideas 
   for the datamining process, and being supportive in general throughout the project. Additional thanks to candyking24
   for having a bot automatically log into 2b2t at Nether spawn every hour throughout January 2026 to add an insane 
   amount of snapshots to our Wayback Machine service. You can check this for yourself by joining `wayback.2b2t.place`,
