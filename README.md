@@ -360,16 +360,16 @@ a lot of great ideas that were implemented into the 2b2t.place software. Working
 experience from all my previous development teamwork ever, and without his and Steve's help, this project would have
 taken at least another additional year to complete.
 
-A huge thank you to VADemon, DaPorkchop, Fionera, and obvTiger for providing insightful ideas and feedback on how to 
-release the data to the public. The use of SquashFS + OverlayFS helped tremendously in this release. Additional thanks 
+A huge thank you to VADemon, DaPorkchop, Fionera, and obvTiger for providing insightful ideas and feedback on how to
+release the data to the public. The use of SquashFS + OverlayFS helped tremendously in this release. Additional thanks
 to Fionera for generously providing a server to do all of the data preparation on, VADemon for providing many detailed
-ideas for data distribution as well as helping revise this README, and to obvTiger for providing alternative data
-distribution methods as well as viable seedbox options to use. I would also like to thank Scaevolus, for the suggestion
-of rounding up `bitsPerEntry` to align with byte boundaries in the zvcr file format. This change reduced the file size
-of this data dump by an impressive amount (around 14%) and saved over 1.3 TiB of storage. I would like to thank
-Purple-blog as well, for the feedback and criticism regarding the zvcr file format, which helped with a cleaner first 
-release of zvcr. \
-Lastly, thank you to all the people that started seeding the Torrent in time for the announcement: 
+ideas for data distribution as well as helping with the social aspect and very deep technicals of this release, and to
+obvTiger for providing alternative data distribution methods as well as viable seedbox options to use. I would also like
+to thank Scaevolus, for the suggestion of rounding up `bitsPerEntry` to align with byte boundaries in the zvcr file
+format. This change reduced the file size of this data dump by an impressive amount (around 14%) and saved over 1.3 TiB
+of storage. I would like to thank Purple-blog as well, for the feedback and criticism regarding the zvcr file format,
+which helped with a cleaner first release of zvcr. \
+Lastly, thank you to all the people that started seeding the Torrent in time for the announcement:
 Jelle, obvTiger, Philipp, DaPorkchop, \_m\_o\_t\_h\_r\_a\_, Fuchs, VADemon, and Fionera. \
 Thanks to all of these people, the data is available via torrent and extremely flexible to download & self-host. Without
 them, the public release would have been nowhere near as user-friendly.
